@@ -7,7 +7,7 @@ What you need is basically.
 * A 64x32 LED matrix board (See below to choose the right one for you)
 * Either the Adafruit RGB Matrix HAT or the Adafruit RGB Matrix Bonnet. 
 * A [5V 4A (4000 mA) Power supply](https://www.amazon.com/ALITOVE-Converter-5-5x2-1mm-100V-240V-Security/dp/B078RT3ZPS/). 4A is the minimum you will need, but I strongly suggest at least 8 or 10A. More details below.
-* A precision screwdriver kit ([like this one](https://www.amazon.com/ORIA-Screwdriver-Professional-Precision-Smartphone/dp/B01E16J6RQ/)
+* A precision screwdriver kit ([like this one](https://www.amazon.com/ORIA-Screwdriver-Professional-Precision-Smartphone/dp/B01E16J6RQ/))
 
 ## Choosing the right LED matrix board.
 Matrix board comes in different size and they are defined by the spacing between each LED. So when you see a 64x32 P3 LED matrix, this means there is 3mm separating each LED. This is really important because the closer the LED are from each other the harder it is to read from a distance. 
