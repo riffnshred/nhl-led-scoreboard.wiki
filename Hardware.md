@@ -36,16 +36,18 @@ If you don't own a soldering iron, you can order a Raspberry Pi Zero WH with a p
 
 ## Power requirements
 > A single 32x16 or 32x32 RGB matrix, running full tilt (all pixels set white), can require nearly 4 Amps of current! Double that figure for a 64x32 matrix.
-[From Adafruit 32x12 and 32x32 matrix guide.](https://learn.adafruit.com/32x16-32x32-rgb-led-matrix/powering)
+-[From Adafruit 32x12 and 32x32 matrix guide.](https://learn.adafruit.com/32x16-32x32-rgb-led-matrix/powering)
 
 So running a single 64x32 led matrix can pull up to 8A if all the led's brightness are set to 100% and the color is set to white. Keep that in mind if you play around with the rgb-led-matrix repo. 
 
 If you use a 4A power supply with this project, you should be fine as long as you keep the brightness under 60%. 
 
-### Raspberry pi requirement
-[Find here the Power Consumption Benchmarks](https://www.pidramble.com/wiki/benchmarks/power-consumption). As you can see in the benchmarks, each Pi models have different power consumption. Also Note that these benchmarks show an average power consumption. Computers and electronics have peaks in their consumption which means if you drive a Pi 3B+ for exemple, it will hover around 980mA for it might peak over 1100mA for fraction of seconds and that can cause damage to parts of your pi and/or corrupt your SD card.
+### Raspberry pi power requirements
+[Find here the Power Consumption Benchmarks](https://www.pidramble.com/wiki/benchmarks/power-consumption). As you can see in the benchmarks, each Pi models have different power consumption. Also Note that these benchmarks show an average power consumption. Computers and electronics have peaks in their consumption which means if you drive a Pi 3B+ without anything plugged to it (no usb and no HDMI) for exemple, it will hover around 980mA but it might peak over 1000mA for fraction of seconds and that can corrupt your SD card if the power supply don't provide enough juice.
 
 > We recommend powering your driving Raspberry Pi from the Pi's microUSB port but we do have a 1A diode on board that will automatically power the Pi if/when the voltage drops. So if you want, just plug in the 5V wall adapter into the HAT and it will automagically power up the Pi too!
-[From the adafruit rgb matrix HAT guide.](https://learn.adafruit.com/adafruit-rgb-matrix-plus-real-time-clock-hat-for-raspberry-pi/pinouts)
+- [From the adafruit rgb matrix HAT guide.](https://learn.adafruit.com/adafruit-rgb-matrix-plus-real-time-clock-hat-for-raspberry-pi/pinouts)
 
-As you can see, there is a way to power the Pi through the HAT (same for the Bonnet) as long the Pi don't need more then 1A  (1000mA). That being said, that means...
+As you can see, there is a way to power the Pi through the HAT (same for the Bonnet) as long as the Pi don't need more than 1A  (1000mA). So if you have a Pi 3B+ and run raspbian buster lite, and don't have anything plugged in the USB ports or on the GPIO pins other then the HAT and Bonnet, your setup can run easily with the power provided by the HAT/Bonnet. I've been running this exact setup for a year now without any issue.
+
+**That's not the case for the Raspberry pi 4B**. We strongly recommend to power this model with it's own PSU, otherwise you are risking corrupting the SD card and need to reinstall everything.
