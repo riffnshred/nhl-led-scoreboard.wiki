@@ -22,7 +22,7 @@ If you are new to the world of electronics, I strongly recommend ordering your m
 
 [Adafruits Matrix boards](https://www.adafruit.com/?q=64x32)
 
-Of course, you can buy these kinds of matrix a bit everywhere now. Aliexpress is filled with options and not all work with the Adafruit HAT/Bonnet or the [rgb-led-matrix repository](https://github.com/hzeller/rpi-rgb-led-matrix). 
+Of course, you can buy these kinds of matrix a bit everywhere now. Aliexpress is filled with options but not all work with the Adafruit HAT/Bonnet or the [rgb-led-matrix repository](https://github.com/hzeller/rpi-rgb-led-matrix). 
 
 The specs to look for are:
 * Type of connector needs to be a HUB75
@@ -32,7 +32,7 @@ The specs to look for are:
 Even with these specs, there is a chance that the matrix board won't work for all sorts of reasons. If you order from these shops and have trouble running your board, look at the issues on the rgb-led-matrix repo and you might find a solution there.
 
 ## Solderless setup
-If you don't own a soldering iron, you can order a Raspberry Pi Zero WH with a pre-soldered header and the bonnet. 
+If you don't own a soldering iron, pick up the bonnet. All Raspberry Pi models except come with a pre-soldered header except for the raspberry pi zero, which you have to specifically buy the pre-soldered version. Make sure that you order the right one. 
 
 ## Power requirements
 > A single 32x16 or 32x32 RGB matrix, running full tilt (all pixels set white), can require nearly 4 Amps of current! Double that figure for a 64x32 matrix.
