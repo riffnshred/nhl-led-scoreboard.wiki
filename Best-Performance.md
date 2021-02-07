@@ -18,7 +18,7 @@ MOD. If not, replace the first flag with --led-gpio-mapping=adafruit-hat).
 This command removes ALL flickering. I only notice some glitch when the scoreboard start. 
 
 **DO NOT USE ON A PI ZERO**. Some of these flags make the scoreboard use more CPU power, which the Pi Zero has none. It might work but it will definitely slow it down.
-
-`--led-gpio-mapping=adafruit-hat-pwm --led-brightness=50 --led-slowdown-gpio=2 --led-pwm-bits=10 --led-limit-refresh=120 --led-pwm-dither-bits=1`
-
+```
+--led-gpio-mapping=adafruit-hat-pwm --led-brightness=50 --led-slowdown-gpio=2 --led-pwm-bits=10 --led-limit-refresh=120 --led-pwm-dither-bits=1
+```
 
