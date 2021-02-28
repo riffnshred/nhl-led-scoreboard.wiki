@@ -5,7 +5,7 @@ Each board comes in different sizes as described in the [hardware page](https://
 For the P3 size panel, I found this 3D model.
 [3D Printed Case.zip](https://github.com/riffnshred/nhl-led-scoreboard/files/3947392/3D.Printed.Case.zip)
 
-I recommend only printing the housing and skipping the back part because it is too difficult to put it on and remove it. Instead, I removed the clips and I used a piece of plexiglass that fits perfectly. I will release a video explaining my process really soon.
+I recommend only printing the housing and skipping the back part because it is too difficult to put it on and remove it. Instead, I removed the clips and I used a piece of plexiglass that fits perfectly.
 
 ## P4 64x32 LED MATRIX
 This is a great looking one that allow you to put the PSU bloc inside the case.
