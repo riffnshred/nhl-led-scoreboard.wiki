@@ -5,8 +5,7 @@ To be sure that you have the best performance possible, this project requires Ra
 This version does not have a GUI which allows the Pi to dedicate as much resource as possible to the scoreboard.
 
 
-![scoreboard demo](assets/images/raspberrypi_OS_lite.png)
-
+![scoreboard demo](https://raw.githubusercontent.com/riffnshred/nhl-led-scoreboard/beta/assets/images/raspberrypi_OS_lite.png)
   
 
 Follow these instructions to install Raspberry Pi OS Lite on your Raspberry Pi and once you are up and running comeback to
@@ -73,7 +72,7 @@ Than run the installation commands above.
 
 #### Using the nhl_setup app (recommended)
 
-![nhl setup](assets/images/nhl_setup.png)
+![nhl setup](https://raw.githubusercontent.com/riffnshred/nhl-led-scoreboard/master/assets/images/nhl_setup.png)
 
   
 
