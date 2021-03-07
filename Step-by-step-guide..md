@@ -175,6 +175,8 @@ This is a list of Flags you can use to optimize your screen's performance. For m
 
 --led-show-refresh Shows the current refresh rate of the LED panel.
 
+--led-limit-refresh Limit the refresh rate of the LED panel to a maximum number.
+
 --led-slowdown-gpio Slow down writing to GPIO. Range: 0..4. (Default: 1)
 
 --led-no-hardware-pulse Don't use hardware pin-pulse generation.
