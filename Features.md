@@ -28,7 +28,7 @@ The board system allows the user to choose what to display depending on the stat
 
   
 
-There are currently three different boards available:
+These are the different boards available:
 
   
 
