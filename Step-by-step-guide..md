@@ -110,24 +110,14 @@ Depending on your setup, you will need to configure the scoreboard using specifi
 
 To do so, start by disabling the audio of the raspberry pi (this is a must to run the led matrix properly).
 
-From the root of the pi open the boot config file like so.
+From the root of the pi run the following commands.
 
 ```
-sudo nano /boot/config.txt
-```
+cat <<EOF | sudo tee /etc/modprobe.d/blacklist-rgb-matrix.conf
+blacklist snd_bcm2835
+EOF
 
-  
-
-Find `dtparam=audio=on` and change it to `dtparam=audio=off`.
-
-  
-
-Save and close the file like so
-
-```
-Press Control-x
-Press y
-Press [enter]
+sudo update-initramfs -u
 ```
 
 reboot the pi
